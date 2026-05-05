@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Индустрия красоты - салон Ольги Вороновой</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+		rel="stylesheet">
+	<!-- Font Awesome для иконок (замена SVG) -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+	<!-- Подключение Swiper -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="Главная">
+
+	<div class="aside-menu" id="asideMenu">
+		<div class="aside-menu__wrapper">
+			<div class="aside-menu__content">
+				<button class="aside-menu__close"></button>
+				<nav class="aside-menu__nav">
+					<ul class="aside-menu__list">
+						<li class="aside-menu__item">
+							<a href="#home">
+								<span class="aside-menu__item-text">Главная</span>
+							</a>
+						</li>
+						<li class="aside-menu__item has-children">
+							<a href="#services">
+								<span class="aside-menu__item-text">Наши услуги</span>
+								<span class="aside-menu__item-icon">
+									<i class="fas fa-chevron-down services__spoiler-icon"></i>
+								</span>
+							</a>
+							<ul class="aside-menu__sub-menu">
+								<li class="aside-menu__sub-item">
+									<a href="#hairCare">Уход за волосами</a>
+								</li>
+								<li class="aside-menu__sub-item">
+									<a href="#nailService">Ногтевой сервис</a>
+								</li>
+								<li class="aside-menu__sub-item">
+									<a href="#cosmetology">Косметология</a>
+								</li>
+								<li class="aside-menu__sub-item">
+									<a href="#permanentMakeup">Перманентный макияж</a>
+								</li>
+							</ul>
+						</li>
+						<li class="aside-menu__item">
+							<a href="#about">
+								<span class="aside-menu__item-text">Почему мы</span>
+							</a>
+						</li>
+						<li class="aside-menu__item">
+							<a href="#masters">
+								<span class="aside-menu__item-text">Наши мастера</span>
+							</a>
+						</li>
+						<li class="aside-menu__item">
+							<a href="#portfolio">
+								<span class="aside-menu__item-text">Наши работы</span>
+							</a>
+						</li>
+						<li class="aside-menu__item">
+							<a href="#reviews">
+								<span class="aside-menu__item-text">Отзывы о нас</span>
+							</a>
+						</li>
+						<li class="aside-menu__item">
+							<a href="#contacts">
+								<span class="aside-menu__item-text">Наши контакты</span>
+							</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</div>
+	<!-- Шапка — полностью скопированная структура из оригинала -->
+	<header class="header">
+		<div class="header__wrap">
+			<!-- Левая часть: телефон -->
+			<div class="header__left-col">
+				<a target="_self" href="tel:+7(000)000-00-00" class="header__phone-link">
+					<span class="header__phone-link--text">
+						+7 (000) 000-00-00
+					</span>
+				</a>
+				<div class="header__header-dropdown header-dropdown">
+					<div class="header-dropdown__dropdown dropdown" id="contactsDropdown">
+						<div class="dropdown__wrapper">
+							<button type="button" aria-haspopup="true" aria-expanded="false"
+								class="dropdown__button">
+								<span class="dropdown__button--text">Контакты</span>
+							</button>
+							<div class="dropdown__content-wrapper">
+								<div class="dropdown__content">
+									<div class="dropdown__content-grid">
+										<!-- Список телефонов -->
+										<ul class="dropdown__content-list">
+											<li class="list__item">
+												<span class="list__item-icon">
+													<img src="./../img/phone.png" alt="max">
+												</span>
+												<a target="_self" href="tel:+7(000)000-00-00">
+													<span>
+														+7 (000) 000-00-00
+													</span>
+												</a>
+											</li>
+											<li class="list__item">
+												<span class="list__item-icon">
+													<img src="./../img/max.png" alt="max">
+												</span>
+												<a target="_self" href="tel:+7(000)000-00-00">
+													<span>
+														@индустрия_красоты
+													</span>
+												</a>
+											</li>
+											<li class="list__item">
+												<span class="list__item-icon">
+													<img src="./../img/telegram.png" alt="telegram">
+												</span>
+												<a target="_blank" href="https://t.me/indystriyakrasot">
+													<span>
+														@indystriyakrasot
+													</span>
+												</a>
+											</li>
+										</ul>
+										<!-- Адрес -->
+										<div class="dropdown__content-items">
+											<i class="fas fa-map-marker-alt"
+												style="font-size: 18px; margin-right: 16px;"></i>
+											<div class="dropdown__content-item">
+												<span class="dropdown__content-item--title">
+													Адрес
+												</span>
+												<span class="dropdown__content-item--text">
+													г. Бердянск, ул. Орджоникидзе, 93
+												</span>
+												<a href="/" class="dropdown__content-item--link">
+													Смотреть на карте
+												</a>
+											</div>
+										</div>
+										<!-- Режим работы -->
+										<div class="dropdown__content-items">
+											<i class="far fa-clock" style="font-size: 18px; margin-right: 16px;"></i>
+											<div class="dropdown__content-item">
+												<span class="dropdown__content-item--title">Режим работы</span>
+												<span class="dropdown__content-item--text">Пн-Пт: с 09:00 до 17:00<br>Суббота: с 11:00 до 15:00</span>
+											</div>
+										</div>
+										<!-- Email --> 
+										<div class="dropdown__content-items">
+											<i class="fas fa-envelope" style="font-size: 18px; margin-right: 16px;"></i>
+											<div class="dropdown__content-item">
+												<span class="dropdown__content-item--title">Email</span>
+												<a target="_self" href="mailto:test@example.com" class="dropdown__content-item--link">
+													<span>test@example.com</span>
+												</a>
+											</div>
+										</div>
+										<!-- Быстрая форма -->
+										<div class="mosaic-form">
+											<form action="#" class="mosaic-form__form">
+												<div class="mosaic-form__title">Нужна консультация?</div>
+												<div class="mosaic-form__group">
+													<div class="mosaic-form__field">
+														<input type="tel" placeholder="Телефон*" class="mosaic-form__text">
+													</div>
+													<button class="mosaic-form__button">Отправить</button>
+												</div>
+												<div class="mosaic-form__field">
+													<label class="mosaic-form__label">
+														<input type="checkbox" value="1" class="mosaic-form__checkbox">
+														<span class="mosaic-form__checkbox-icon"></span>
+														<span class="mosaic-form__value">Я согласен на обработку <a href="./policy.html"
+																target="_blank">персональных данных</a></span>
+													</label>
+												</div>
+											</form>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Логотип / название -->
+			<div class="header__center-col">
+				<a href="/" class="logo">
+					<img src="./img/logo_center.png" alt="">
+				</a>
+			</div>
+			<!-- Мобильное меню (кнопка) -->
+			<div class="header__right-col">
+				<div role="button" class="contacts-menu" id="mobileMenuBtn">
+					<span class="contacts-menu__text mob-hide">Меню</span>
+					<span class="contacts-menu__icon"></span>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- Hero слайдер -->
+	<section class="hero" id="home">
+		<div class="hero__slider swiper">
+			<div class="swiper-wrapper">
+				<!-- Слайд 1 -->
+				<div class="swiper-slide hero__slide">
+					<div class="hero__bg">
+						<img src="./img/hero/hero-bg-1.jpg" alt="Салон красоты">
+					</div>
+					<div class="container hero__container">
+						<div class="hero__content">
+							<h1 class="hero__title">САЛОН КРАСОТЫ</h1>
+							<p class="hero__text">10% скидка на любые услуги салона при первом визите!</p>
+							<button class="btn" data-popup="universalForm" data-form-type="contact">Связаться с нами</button>
+						</div>
+					</div>
+				</div>
+				<!-- Слайд 2 -->
+				<div class="swiper-slide hero__slide">
+					<div class="hero__bg">
+						<img src="./img/hero/hero-bg-2.jpg" alt="Преображение">
+					</div>
+					<div class="container hero__container">
+						<div class="hero__content">
+							<h2 class="hero__title">ПРЕОБРАЖЕНИЕ</h2>
+							<p class="hero__text">Лучшие мастера и премиальные материалы</p>
+							<button class="btn" data-popup="universalForm" data-form-type="contact">Связаться с нами</button>
+						</div>
+					</div>
+				</div>
+				<!-- Слайд 3 -->
+				<div class="swiper-slide hero__slide">
+					<div class="hero__bg">
+						<img src="img/hero/hero-bg-3.jpg" alt="Забота о вас">
+					</div>
+					<div class="container hero__container">
+						<div class="hero__content">
+							<h2 class="hero__title">ЗАБОТА О ВАС</h2>
+							<p class="hero__text">Индивидуальный подход к каждому гостю</p>
+							<button class="btn" data-popup="universalForm" data-form-type="contact">Связаться с нами</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Стрелки навигации -->
+			<div class="swiper-button-prev hero__prev">
+				<svg xmlns="http://www.w3.org/2000/svg" width="48" height="16" viewBox="0 0 48 16" data-prefix="ibl2i2m8r">
+					<path data-name="1AleftW.svg"
+						d="M.007 7.964v.051a.974.974 0 0 0 .16.5c.013.02.008.046.022.066l5.028 7a.974.974 0 0 0 1.372.22 1 1 0 0 0 .217-1.39L2.915 9h43.777a1.037 1.037 0 1 0 0-2H2.91l3.892-5.419A1 1 0 0 0 6.585.192a.974.974 0 0 0-1.372.219l-5.028 7c-.017.023-.011.055-.026.079a.97.97 0 0 0-.152.474z"
+						fill-rule="evenodd" opacity=".8" class="path-i1r624r6r" fill="#fff"></path>
+				</svg>
+			</div>
+			<div class="swiper-button-next hero__next">
+				<svg xmlns="http://www.w3.org/2000/svg" width="48" height="16" viewBox="0 0 48 16" data-prefix="iphjdwz7e">
+					<path data-name="1ArightW.svg"
+						d="M47.993 7.964v.051a.975.975 0 0 1-.161.5c-.012.02-.007.046-.021.066l-5.028 7a.974.974 0 0 1-1.372.22 1 1 0 0 1-.217-1.39L45.085 9H1.308a1.037 1.037 0 1 1 0-2H45.09L41.2 1.58a1 1 0 0 1 .217-1.389.974.974 0 0 1 1.372.219l5.028 7c.017.023.011.055.026.079a.981.981 0 0 1 .15.475z"
+						fill-rule="evenodd" class="path-iyif1ui3x" fill="#fff"></path>
+				</svg>
+			</div>
+			<!-- Пагинация (точки) -->
+			<div class="swiper-pagination hero__pagination"></div>
+		</div>
+	</section>
+
+	<!-- Секция услуг -->
+	<section class="section services" id="services">
+		<div class="container">
+			<h2 class="section__title">Наши услуги</h2>
+			<div class="services__grid">
+	
+				<!-- Карточка 1 -->
+				<div class="services__card" id="hairCare">
+					<div class="services__card-img">
+						<img src="img/services/service_1.png" alt="Уход за волосами">
+					</div>
+					<div class="services__card-content">
+						<h3 class="services__card-title">Уход за волосами</h3>
+						<p class="services__card-desc">Стрижки мужские и женские, окрашивание, укладки, мелирование</p>
+						<div class="services__prices-wrapper" data-spoiler>
+							<div class="services__prices-list">
+								<div class="services__price-item">
+									<span class="services__price-name">Стрижки</span>
+									<span class="services__price-value">от <span data-id="priceValue">600</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Окрашивание</span>
+									<span class="services__price-value">от <span data-id="priceValue">1500</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Укладки</span>
+									<span class="services__price-value">от <span data-id="priceValue">1600</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Мелирование</span>
+									<span class="services__price-value">от <span data-id="priceValue">3000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Колорирование</span>
+									<span class="services__price-value">от <span data-id="priceValue">4000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Прически</span>
+									<span class="services__price-value">от <span data-id="priceValue">3000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Свадебные прически</span>
+									<span class="services__price-value">от <span data-id="priceValue">4000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Плетение кос</span>
+									<span class="services__price-value">от <span data-id="priceValue">1500</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Плетение с канекалоном</span>
+									<span class="services__price-value">от <span data-id="priceValue">2500</span> ₽</span>
+								</div>
+							</div>
+							<button class="btn services__order-btn" data-popup="universalForm" data-form-type="service" data-service-name="Уход за волосами">Записаться</button>
+						</div>
+						<button class="services__spoiler-btn" data-spoiler-trigger>
+							<span class="services__spoiler-show">Посмотреть все цены</span>
+							<span class="services__spoiler-hide is-hidden">Скрыть</span>
+							<i class="fas fa-chevron-down services__spoiler-icon"></i>
+						</button>
+					</div>
+				</div>
+	
+				<!-- Карточка 2 -->
+				<div class="services__card" id="nailService">
+					<div class="services__card-img">
+						<img src="img/services/service_3.png" alt="Ногтевой сервис">
+					</div>
+					<div class="services__card-content">
+						<h3 class="services__card-title">Ногтевой сервис</h3>
+						<p class="services__card-desc">Маникюр, педикюр, наращивание ногтей, уход за ногтями</p>
+						<div class="services__prices-wrapper" data-spoiler>
+							<div class="services__prices-list">
+								<div class="services__price-item">
+									<span class="services__price-name">Маникюр, коррекция</span>
+									<span class="services__price-value">от <span data-id="priceValue">2000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Маникюр, наращивание</span>
+									<span class="services__price-value">от <span data-id="priceValue">3000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Гигиенический маникюр</span>
+									<span class="services__price-value">от <span data-id="priceValue">700</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Педикюр полный без покрытия</span>
+									<span class="services__price-value">от <span data-id="priceValue">2000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Педикюр с покрытием</span>
+									<span class="services__price-value">от <span data-id="priceValue">3000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Педикюр, покрытие</span>
+									<span class="services__price-value">от <span data-id="priceValue">1500</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Педикюр, обработки пальчиков</span>
+									<span class="services__price-value">от <span data-id="priceValue">800</span> ₽</span>
+								</div>
+							</div>
+							<button class="btn services__order-btn" data-popup="universalForm" data-form-type="service" data-service-name="Ногтевой сервис">Записаться</button>
+						</div>
+						<button class="services__spoiler-btn" data-spoiler-trigger>
+							<span class="services__spoiler-show">Посмотреть все цены</span>
+							<span class="services__spoiler-hide is-hidden">Скрыть</span>
+							<i class="fas fa-chevron-down services__spoiler-icon"></i>
+						</button>
+					</div>
+				</div>
+	
+				<!-- Карточка 3 -->
+				<div class="services__card" id="cosmetology">
+					<div class="services__card-img">
+						<img src="img/services/service_2.png" alt="Косметология">
+					</div>
+					<div class="services__card-content">
+						<h3 class="services__card-title">Косметология</h3>
+						<p class="services__card-desc">Макияж свадебный, макияж вечерний, уход за бровями</p>
+						<div class="services__prices-wrapper" data-spoiler>
+							<div class="services__prices-list">
+								<div class="services__price-item">
+									<span class="services__price-name">Макияж свадебный , вечерний</span>
+									<span class="services__price-value">от <span data-id="priceValue">2000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Оформление бровей + окрашивание</span>
+									<span class="services__price-value">от <span data-id="priceValue">1000</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Покраска бровей</span>
+									<span class="services__price-value">от <span data-id="priceValue">600</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Коррекция бровей</span>
+									<span class="services__price-value">от <span data-id="priceValue">600</span> ₽</span>
+								</div>
+							</div>
+							<button class="btn services__order-btn" data-popup="universalForm" data-form-type="service"
+								data-service-name="Косметология">Записаться</button>
+						</div>
+						<button class="services__spoiler-btn" data-spoiler-trigger>
+							<span class="services__spoiler-show">Посмотреть все цены</span>
+							<span class="services__spoiler-hide is-hidden">Скрыть</span>
+							<i class="fas fa-chevron-down services__spoiler-icon"></i>
+						</button>
+					</div>
+				</div>
+	
+				<!-- Карточка 4 -->
+				<div class="services__card" id="permanentMakeup">
+					<div class="services__card-img">
+						<img src="img/services/service_4.png" alt="Массаж">
+					</div>
+					<div class="services__card-content">
+						<h3 class="services__card-title">Перманентный макияж</h3>
+						<p class="services__card-desc">Перманент бровей, межресничка, оформление и покраска</p>
+						<div class="services__prices-wrapper" data-spoiler>
+							<div class="services__prices-list">
+								<div class="services__price-item">
+									<span class="services__price-name">Перманент бровей</span>
+									<span class="services__price-value"><span data-id="priceValue">5500</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Перманент межресничка</span>
+									<span class="services__price-value"><span data-id="priceValue">3500</span> ₽</span>
+								</div>
+								<div class="services__price-item">
+									<span class="services__price-name">Оформление и покраска бровей</span>
+									<span class="services__price-value"><span data-id="priceValue">1200</span> ₽</span>
+								</div>
+							</div>
+							<button class="btn services__order-btn" data-popup="universalForm" data-form-type="service"
+								data-service-name="Перманентный макияж">Записаться</button>
+						</div>
+						<button class="services__spoiler-btn" data-spoiler-trigger>
+							<span class="services__spoiler-show">Посмотреть все цены</span>
+							<span class="services__spoiler-hide is-hidden">Скрыть</span>
+							<i class="fas fa-chevron-down services__spoiler-icon"></i>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Секция "Почему мы" -->
+	<section class="section why-us" id="about">
+		<div class="container">
+			<!-- Шапка: две колонки + вертикальная линия -->
+			<div class="why-us__header">
+				<div class="why-us__header-col">
+					<h2 class="section__title section__title--why-us">Почему мы?</h2>
+				</div>
+				<div class="why-us__header-col">
+					<p class="why-us__subtitle">Уникальные достижения мастеров салона обеспечиваются их высоким профессиональным уровнем, позитивным настроем, стремлением добиться максимально качественный результат!</p>
+				</div>
+			</div>
+			<!-- Контент: три карточки с преимуществами -->
+			<div class="why-us__grid">
+				<div class="why-us__item">
+					<div class="why-us__number">
+						<span>01</span>
+					</div>
+					<h3 class="why-us__item-title">Широкий перечень услуг</h3>
+					<p class="why-us__item-text">Это касается стрижек и праздничных причесок, визажа, ногтевого сервиса, ухода за
+						бровями и ресницами.</p>
+				</div>
+				<div class="why-us__item">
+					<div class="why-us__number">
+						<span>02</span>
+					</div>
+					<h3 class="why-us__item-title">Профессиональный уровень</h3>
+					<p class="why-us__item-text">Высокая квалификация и многолетний опыт мастеров. Постоянное обучение, знание современных техник и индивидуальный подход.</p>
+				</div>
+				<div class="why-us__item">
+					<div class="why-us__number">
+						<span>03</span>
+					</div>
+					<h3 class="why-us__item-title">Приятные бонусы</h3>
+					<p class="why-us__item-text">Салона являются также доступные цены на услуги, сочетание их качества со стоимостью
+						в данном случае идеально.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Секция "Наши мастера" -->
+	<section class="masters" id="masters">
+		<div class="container">
+			<h2 class="masters__title section__title">Наши мастера</h2>
+	
+			<!-- Слайдер маcтеров -->
+			<div class="masters__slider swiper">
+
+				<div class="masters__nav">
+					<div class="swiper-button-prev masters__prev">
+						<svg xmlns="http://www.w3.org/2000/svg" width="48" height="16" viewBox="0 0 48 16">
+							<path data-name="1AleftW.svg"
+								d="M.007 7.964v.051a.974.974 0 0 0 .16.5c.013.02.008.046.022.066l5.028 7a.974.974 0 0 0 1.372.22 1 1 0 0 0 .217-1.39L2.915 9h43.777a1.037 1.037 0 1 0 0-2H2.91l3.892-5.419A1 1 0 0 0 6.585.192a.974.974 0 0 0-1.372.219l-5.028 7c-.017.023-.011.055-.026.079a.97.97 0 0 0-.152.474z"
+								fill-rule="evenodd" opacity=".8" class="path-i1r624r6r" fill="#fff"></path>
+						</svg>
+					</div>
+					<div class="swiper-button-next masters__next">
+						<svg xmlns="http://www.w3.org/2000/svg" width="48" height="16" viewBox="0 0 48 16">
+							<path data-name="1ArightW.svg"
+								d="M47.993 7.964v.051a.975.975 0 0 1-.161.5c-.012.02-.007.046-.021.066l-5.028 7a.974.974 0 0 1-1.372.22 1 1 0 0 1-.217-1.39L45.085 9H1.308a1.037 1.037 0 1 1 0-2H45.09L41.2 1.58a1 1 0 0 1 .217-1.389.974.974 0 0 1 1.372.219l5.028 7c.017.023.011.055.026.079a.981.981 0 0 1 .15.475z"
+								fill-rule="evenodd" class="path-iyif1ui3x" fill="#fff"></path>
+						</svg>
+					</div>
+				</div>
+				<div class="swiper-wrapper">
+	
+					<!-- Слайд 1 -->
+					<div class="swiper-slide masters__slide">
+						<div class="masters__card">
+							<div class="masters__photo">
+								<img src="img/masters/фото_4_анна.png" alt="мастер Анна">
+							</div>
+							<div class="masters__content">
+								<h3 class="masters__name">Мастер Анна</h3>
+								<p class="masters__specialty">Мастер-универсал</p>
+								<p class="masters__education">Берётся за то, что кажется сложным: растяжки, выход из тёмного, блонд — и делает это очень красиво.</p>
+								<p class="masters__experience">В профессии c 2016 года.</p>
+								<button class="btn btn-outline masters__btn" data-popup="universalForm" data-form-type="master"
+									data-master-name="Анна">Записаться</button>
+							</div>
+						</div>
+					</div>
+	
+					<!-- Слайд 2 -->
+					<div class="swiper-slide masters__slide">
+						<div class="masters__card">
+							<div class="masters__photo">
+								<img src="img/masters/фото_Валерия.png" alt="мастер Валерия">
+							</div>
+							<div class="masters__content">
+								<h3 class="masters__name">Мастер Валерия</h3>
+								<p class="masters__specialty">Мастер ногтевого сервиса</p>
+								<p class="masters__education">Аккуратная работа, внимание к деталям, стерильность и индивидуальный подход к каждому клиенту.</p>
+								<p class="masters__experience">В профессии c 2020 года.</p>
+								<button class="btn btn-outline masters__btn" data-popup="universalForm" data-form-type="master"
+									data-master-name="Валерия">Записаться</button>
+							</div>
+						</div>
+					</div>
+	
+					<!-- Слайд 3 -->
+					<div class="swiper-slide masters__slide">
+						<div class="masters__card">
+							<div class="masters__photo">
+								<img src="img/masters/фото_Кристина.png" alt="Милена Кристина">
+							</div>
+							<div class="masters__content">
+								<h3 class="masters__name">Мастер Кристина</h3>
+								<p class="masters__specialty">Мастер-универсал</p>
+								<p class="masters__education">Подберёт форму подчеркнёт стиль и сделает так, как вам действительно идёт</p>
+								<p class="masters__experience">В профессии c 2011 года.</p>
+								<button class="btn btn-outline masters__btn" data-popup="universalForm" data-form-type="master"
+									data-master-name="Кристина">Записаться</button>
+							</div>
+						</div>
+					</div>
+	
+					<!-- Слайд 4 -->
+					<div class="swiper-slide masters__slide">
+						<div class="masters__card">
+							<div class="masters__photo">
+								<img src="img/masters/фото_Татьяна.png" alt="Мастер Татьяна">
+							</div>
+							<div class="masters__content">
+								<h3 class="masters__name">Мастер Татьяна</h3>
+								<p class="masters__specialty">Мастер маникюра</p>
+								<p class="masters__education">Специалист, который сочетает аккуратность, профессионализм и чувство стиля.</p>
+								<p class="masters__experience">В профессии c 2021 года.</p>
+								<button class="btn btn-outline masters__btn" data-popup="universalForm" data-form-type="master"
+									data-master-name="Татьяна">Записаться</button>
+							</div>
+						</div>
+					</div>
+	
+					<!-- Слайд 5 -->
+					<div class="swiper-slide masters__slide">
+						<div class="masters__card">
+							<div class="masters__photo">
+								<img src="img/masters/фото_Лариса.png" alt="Мастер Лариса">
+							</div>
+							<div class="masters__content">
+								<h3 class="masters__name">Мастер Лариса</h3>
+								<p class="masters__specialty">Мастер-универсал</p>
+								<p class="masters__education">Создаёт стильные, аккуратные и современные образы. Идеально подбирает образ под тип внешности и стиль жизни.</p>
+								<p class="masters__experience">В профессии c 2021 года.</p>
+								<button class="btn btn-outline masters__btn" data-popup="universalForm" data-form-type="master"
+									data-master-name="Лариса">Записаться</button>
+							</div>
+						</div>
+					</div>
+
+					<!-- Слайд 6 -->
+					<div class="swiper-slide masters__slide">
+						<div class="masters__card">
+							<div class="masters__photo">
+								<img src="img/masters/фото_Наташа.png" alt="Мастер Наташа">
+							</div>
+							<div class="masters__content">
+								<h3 class="masters__name">Мастер Наташа</h3>
+								<p class="masters__specialty">Мастер перманентного макияжа</p>
+								<p class="masters__education">Профессиональный мастер перманентного макияжа и бровист. Создаёт естественную красоту, подчеркивая вашу индивидуальность.</p>
+								<p class="masters__experience">В профессии c 2021 года.</p>
+								<button class="btn btn-outline masters__btn" data-popup="universalForm" data-form-type="master"
+									data-master-name="Наташа">Записаться</button>
+							</div>
+						</div>
+					</div>
+				</div>
+	
+				<!-- Пагинация и навигация -->
+				<div class="swiper-pagination masters__pagination"></div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Секция Портфолио -->
+<section class="portfolio" id="portfolio">
+	<div class="container">
+		<div class="why-us__header">
+			<div class="why-us__header-col">
+				<h2 class="section__title section__title--why-us">Портфолио</h2>
+			</div>
+			<div class="why-us__header-col">
+				<p class="why-us__subtitle">Трудное будет сделано немедленно, невозможное потребует чуть больше времени.</p>
+			</div>
+		</div>
+
+		<div class="portfolio__grid">
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_1.png" alt="Работа 1">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_2.png" alt="Работа 2">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_3.png" alt="Работа 3">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_4.png" alt="Работа 4">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_5.png" alt="Работа 5">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_6.png" alt="Работа 6">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_7.png" alt="Работа 7">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_8.png" alt="Работа 8">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_9.png" alt="Работа 9">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_10.png" alt="Работа 10">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_11.png" alt="Работа 11">
+			</div>
+			<div class="portfolio__item">
+				<img src="img/portfolio/portfolio_12.png" alt="Работа 12">
+			</div>
+			<!-- добавьте больше элементов по необходимости -->
+		</div>
+	</div>
+</section>
+
+<!-- Секция Отзывы -->
+<section class="reviews" id="reviews">
+	<div class="container">
+		<h2 class="section__title">Отзывы клиентов</h2>
+		<div class="reviews__slider swiper">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide reviews__slide">
+					<div class="reviews__card">
+						<p class="reviews__text">Очень понравился салон! Отличные мастера, внимательное отношение, атмосфера уюта.
+							Обязательно приду ещё.</p>
+							<div class="reviews__user">
+								<span class="reviews__name">Анна</span>
+								<div class="reviews__stars">
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+								</div>
+							</div>
+					</div>
+				</div>
+				<div class="swiper-slide reviews__slide">
+					<div class="reviews__card">
+						<p class="reviews__text">Делала стрижку у мастера Анны — результат превзошёл ожидания. Очень довольна,
+							спасибо!</p>
+							<div class="reviews__user">
+								<span class="reviews__name">Екатерина</span>
+								<div class="reviews__stars">
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+								</div>
+							</div>
+					</div>
+				</div>
+				<div class="swiper-slide reviews__slide">
+					<div class="reviews__card">
+						<p class="reviews__text">Лучший салон города! Профессионалы своего дела, всегда рада возвращаться сюда снова
+							и снова.</p>
+							<div class="reviews__user">
+								<span class="reviews__name">Мария</span>
+								<div class="reviews__stars">
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+									<i class="fas fa-star"></i>
+								</div>
+							</div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-pagination reviews__pagination"></div>
+		</div>
+	</div>
+</section>
+
+<!-- Футер / Контакты -->
+<footer class="footer" id="contacts">
+	<div class="scroll-to-top" id="scrollToTop"></div>
+	<div class="container">
+		<!-- Шапка футера: две колонки как в секции "Почему мы" -->
+		<div class="footer__header">
+			<div class="footer__header-col">
+				<h2 class="section__title section__title--footer">Контакты</h2>
+			</div>
+			<div class="footer__header-col">
+				<p class="footer__subtitle">Мы всегда на связи,<br>звоните,  пишите, записывайтесь.</p>
+			</div>
+		</div>
+
+		<!-- Карта (вместо Яндекс.Карт – заглушка с фоном) -->
+		<div class="footer__map" id="footerMap">
+			<iframe src="https://yandex.ru/map-widget/v1/?z=12&ol=biz&oid=49603020850" width="100%" height="100%"
+				frameborder="0"></iframe>
+		</div>
+
+		<!-- Нижняя часть: три колонки -->
+		<div class="footer__body">
+			<!-- Колонка 1: телефоны -->
+			<div class="footer__col">
+				<div class="footer__contacts">
+					<a href="./" class="logo footer__logo">
+						<img src="./img/logo.png" alt="logotype">
+					</a>
+					<a href="tel:+7(000)000-00-00" class="footer__phone">+7 (000) 000-00-00</a>
+					<button class="btn" data-popup="universalForm" data-form-type="contact">Связаться с нами</button>
+				</div>
+			</div>
+
+			<!-- Колонка 2: режим работы, адрес, email -->
+			<div class="footer__col">
+				<div class="footer__info">
+					<div class="footer__info-item">
+						<i class="far fa-clock"></i>
+						<span>Пн-Пт: с 09:00 до 17:00<br>Суббота: с 11:00 до 15:00</span>
+					</div>
+					<div class="footer__info-item">
+						<i class="fas fa-map-marker-alt"></i>
+						<span>г. Бердянск, ул. Орджоникидзе, 93</span>
+					</div>
+					<div class="footer__info-item">
+						<i class="fas fa-envelope"></i>
+						<a href="mailto:test@example.com">test@example.com</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Колонка 3: соцсети и способы оплаты -->
+			<div class="footer__col">
+				<div class="footer__social">
+					<span>Мы в соцсетях:</span>
+					<div class="footer__social-links">
+						<a href="#" class="footer__social-link">
+							<img src="./img/max.png" alt="max">
+						</a>
+						<a href="#" class="footer__social-link">
+							<img src="./img/telegram.png" alt="telegram">
+						</a>
+					</div>
+				</div>
+				<div class="footer__payments">
+					<span>Способы оплаты:</span>
+					<div class="footer__payments-items">
+						<div class="footer__payment" title="наличными">
+							<img src="./img/paiments/nal.png" alt="nal">
+						</div>
+						<div class="footer__payment" title="СБЕР">
+							<img src="./img/paiments/sber.png" alt="sber">
+						</div>
+						<div class="footer__payment" title="ПСБ">
+							<img src="./img/paiments/psb.png" alt="psb">
+						</div>
+						<div class="footer__payment" title="терминал">
+							<img src="./img/paiments/terminal.png" alt="terminal">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer__bottom">
+			<div class="footer__bottom-row">
+				<div class="footer__copyright">
+					© 2026 Индустрия красоты
+				</div>
+				<div class="footer__developer">
+					<a href="./policy.html">Политика конфиденциальности</a>
+					<span class="footer__dev-link">Разработано <a href="https://rocket-ads.ru">RocketADS🚀</a></span>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<!-- Попап (универсальный) -->
+<div class="popup" id="popup">
+	<div class="popup__overlay" id="popupOverlay"></div>
+	<div class="popup__container">
+		<button class="popup__close" id="popupClose">&times;</button>
+		<div class="popup__content" id="popupContent">
+			<!-- сюда будет подставляться форма -->
+		</div>
+	</div>
+</div>
+
+<!-- Скрытая универсальная форма -->
+<div style="display: none;">
+	<form id="universalForm" class="popup-form">
+		<h3 class="popup-form__title" id="formTitle">Связаться с нами</h3>
+
+		<!-- Скрытые поля (заполняются из data-атрибутов кнопки) -->
+		<input type="hidden" name="form_type" id="formType" value="">
+		<input type="hidden" name="service_name" id="serviceName" value="">
+		<input type="hidden" name="master_name" id="masterName" value="">
+
+		<div class="popup-form__field">
+			<input type="text" name="name" placeholder="Ваше имя *" required>
+		</div>
+		<div class="popup-form__field">
+			<input type="tel" name="phone" placeholder="Телефон *" required>
+		</div>
+		<div class="popup-form__field">
+			<textarea name="message" rows="4" id="formMessage" placeholder="Сообщение"></textarea>
+		</div>
+		<div class="popup-form__field popup-form__checkbox">
+			<label>
+				<input type="checkbox" required>
+				<span>Я согласен на обработку <a href="./policy.html" target="_blank">персональных данных</a></span>
+			</label>
+		</div>
+		<button type="submit" class="btn popup-form__submit" id="formSubmitBtn">Отправить</button>
+	</form>
+</div>
+
+	<script src="./js/script.js"></script>
+</body>
+</html>
